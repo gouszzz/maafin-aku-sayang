@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maafinn Akuu Yaa Nadinn Sayangkuu Yangg Cantikk❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+#bear{
+    width:130px;
+    margin-bottom:20px;
+    animation:float 2s ease-in-out infinite;
+    transition:.2s;
+}
+
+.shake{
+    animation:shake .5s;
+}
+
+@keyframes shake{
+
+0%{transform:translateX(0);}
+20%{transform:translateX(-8px);}
+40%{transform:translateX(8px);}
+60%{transform:translateX(-8px);}
+80%{transform:translateX(8px);}
+100%{transform:translateX(0);}
+
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffb199);
+    overflow:hidden;
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:380px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:35px 25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+    position:relative;
+}
+
+img{
+   #bear{
+    width:130px;
+    margin-bottom:20px;
+    animation:float 2s ease-in-out infinite;
+    transition:.2s;
+}
+
+.shake{
+    animation:shake .5s;
+}
+
+@keyframes shake{
+0%{transform:translateX(0);}
+20%{transform:translateX(-8px);}
+40%{transform:translateX(8px);}
+60%{transform:translateX(-8px);}
+80%{transform:translateX(8px);}
+100%{transform:translateX(0);}
+}
+    
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+h1{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:17px;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.button-area{
+    width:100%;
+    height:70px;
+    position:relative;
+}
+
+button{
+    width:140px;
+    height:52px;
+    border:none;
+    border-radius:40px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    position:absolute;
+}
+
+#yes{
+    left:0;
+    background:#00c853;
+    color:white;
+}
+
+#yes:hover{
+    transform:scale(1.07);
+    box-shadow:0 0 20px #00ff84;
+}
+
+#no{
+    right:0;
+    background:#ff1744;
+    color:white;
+}
+
+.message{
+    margin-top:25px;
+    font-size:22px;
+    font-weight:bold;
+    display:none;
+    animation:fade .8s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.heart{
+    position:absolute;
+    color:#ff1744;
+    font-size:22px;
+    animation:love 4s linear infinite;
+}
+
+@keyframes love{
+    from{
+        transform:translateY(100vh) scale(.5);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+@media(max-width:420px){
+
+button{
+    width:120px;
+    height:48px;
+    font-size:16px;
+}
+
+h1{
+    font-size:24px;
+}
+
+p{
+    font-size:16px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<img
+id="bear"
+src="https://media.tenor.com/Q8L7z2P5L4AAAAAi/cute-bear.gif">
+
+<h1>Maafinn Akuu Yaa Nadinn Sayanggkuu Yangg Cantikk 🥺❤️</h1>
+
+<p>
+maaffinn akuu yaa sayangg akuu salahhh babyy akuu malahh hapuss sg kuu kemarinn ituuu.<br>
+maaff yaa bikinn kamuu kecewaaa sakitt hatii dann sedihh babyyy akuu mintaa maaff sayangg.<br>
+maafinn akuu yaa sayanggg😭😭?
+</p>
+
+<div class="button-area">
+
+<button id="yes">Maafin ❤️</button>
+
+<button id="no">Gamau 😒</button>
+
+</div>
+
+<div class="message" id="msg">
+YEEAAAY!! 🥹❤️<br><br>
+makasiii yaa sayanggg sudaa maafinn akuu <br>
+LOVEE UU SOO MUCHHH BABYYYY 🤍🤍🤍
+</div>
+
+</div>
+
+<script>
+
+const no=document.getElementById("no");
+const yes=document.getElementById("yes");
+const msg=document.getElementById("msg");
+const bear=document.getElementById("bear");
+
+function pindah(){
+
+let area=document.querySelector(".button-area");
+
+let maxX=area.clientWidth-120;
+let maxY=20;
+
+let x=Math.random()*maxX;
+let y=Math.random()*maxY;
+
+no.style.left=x+"px";
+no.style.top=y+"px";
+
+}
+
+no.addEventListener("mouseover",()=>{
+
+bear.classList.add("shake");
+
+setTimeout(()=>{
+bear.classList.remove("shake");
+},500);
+
+pindah();
+
+});
+no.addEventListener("touchstart",()=>{
+
+bear.classList.add("shake");
+
+setTimeout(()=>{
+bear.classList.remove("shake");
+},500);
+
+pindah();
+
+});
+no.addEventListener("click",pindah);
+
+yes.onclick=function(){
+
+msg.style.display="block";
+
+yes.style.display="none";
+no.style.display="none";
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+
+heart.style.fontSize=(Math.random()*25+20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
